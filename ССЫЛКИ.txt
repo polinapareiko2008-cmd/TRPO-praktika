@@ -1,6 +1,6 @@
 Ссылка на сайт:https://smartgeogrodno.tilda.ws/
 
-Ссылка на UX-прототип:https://www.figma.com/design/SIf0FiCelBEkd46WbzzRys/Untitled?node-id=1-3&t=oCSrDLkghasuKNeM-0
+Ссылка на UI-прототип:https://www.figma.com/design/SIf0FiCelBEkd46WbzzRys/Untitled?node-id=1-3&t=oCSrDLkghasuKNeM-0
 
 Данные для входа в редактор Tilda:
 Почта: tildapol39@gmail.com
